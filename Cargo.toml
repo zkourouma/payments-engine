@@ -1,0 +1,10 @@
+[package]
+edition = "2024"
+name = "payments-engine"
+version = "0.1.0"
+
+[dependencies]
+anyhow = "1"
+clap = { version = "4", features = ["cargo", "derive"] }
+csv = "1"
+serde = { version = "1", features = ["derive"] }
