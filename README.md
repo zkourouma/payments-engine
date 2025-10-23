@@ -1,7 +1,10 @@
 # Payments Engine
-## getting started
+## Getting Started
+```sh
 git pull
+cd payments-engine
 cargo run -- transactions.csv > accounts.csv
+```
 
 ## Overview
 Given a CSV representing a series of transactions, implement a simple toy transactions engine that processes the payments crediting and debiting accounts. After processing the complete set of payments output the client account balances You should be able to run your payments engine like
